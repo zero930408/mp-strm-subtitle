@@ -1,0 +1,15 @@
+{
+  "StrmAiSubtitleV2": {
+    "name": "STRM AI 字幕 V2",
+    "description": "扫描 strm 直链，ffmpeg 边读边抽音轨 + faster-whisper 转录生成 SRT，视频本体不落盘。复用 MoviePilot 容器已有依赖，定时 + 命令 /strm字幕 触发。",
+    "labels": "字幕,STRM,AI",
+    "version": "2.0.0",
+    "icon": "Moviepilot_A.png",
+    "author": "zero",
+    "level": 1,
+    "system_version": ">=3.0.0",
+    "history": {
+      "v2.0.0": "容器内部署：直接复用 MoviePilot 内已装的 faster-whisper/ffmpeg，无需外部 venv；专处理 strm 直链。"
+    }
+  }
+}
